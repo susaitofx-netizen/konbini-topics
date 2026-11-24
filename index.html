@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="data:,">
-<title>コンビニ3社 今週のトピック比較（2026年11月6日）</title>
+<title>コンビニ3社 今週のトピック比較（2026年11月24日）</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@700;900&display=swap" rel="stylesheet">
 <style>
@@ -35,6 +35,7 @@ html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--text);font-family:"Noto Sans JP",system-ui,-apple-system,"Hiragino Kaku Gothic ProN",sans-serif;line-height:1.75;font-size:15.5px}
 a{color:inherit}
 .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+/* hero */
 .hero{padding:28px 0 0;border-bottom:1px solid var(--line)}
 .hero-top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
 .date-badge{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;letter-spacing:.06em;border:1px solid var(--line);border-radius:999px;padding:6px 12px;background:var(--bg2)}
@@ -49,11 +50,13 @@ a{color:inherit}
 .chip.s{border-color:#f8d2ad;background:var(--seven-bg);color:var(--seven-dark)}
 .chip.f{border-color:#bfe8cc;background:var(--fami-bg);color:#14532d}
 @media (prefers-color-scheme: dark){.chip.f{color:#bbf7d0}}
+/* sticky nav */
 .nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb, var(--bg) 92%, transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .nav-inner{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding:10px 0}
 .nav-inner::-webkit-scrollbar{display:none}
 .nav a{flex-shrink:0;font-size:13.5px;font-weight:700;text-decoration:none;padding:8px 13px;border-radius:999px;color:var(--muted)}
 .nav a.active,.nav a:hover{background:var(--text);color:var(--bg)}
+/* summary strip */
 .summary{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:20px 0 0}
 @media(max-width:760px){.summary{grid-template-columns:1fr}}
 .sum-card{border:1px solid var(--line);border-radius:16px;padding:16px 16px 14px;background:var(--surface)}
@@ -62,10 +65,12 @@ a{color:inherit}
 .sum-card p b{color:var(--text)}
 .bar{height:4px;border-radius:99px;margin-bottom:12px}
 .bar.l{background:var(--lawson)} .bar.s{background:linear-gradient(90deg,var(--seven) 0 55%,var(--seven2) 55%)} .bar.f{background:linear-gradient(90deg,var(--fami) 0 55%,var(--fami2) 55%)}
+/* sections */
 section{padding:28px 0 8px}
 .sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:14px}
 .sec-head h2{font-size:22px;line-height:1.3;margin:0;font-weight:900;letter-spacing:-.02em}
 .sec-head p{margin:0;color:var(--muted);font-size:13.5px}
+/* compare table - desktop */
 .compare{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--surface);box-shadow:var(--shadow)}
 .compare-head,.compare-row{display:grid;grid-template-columns:148px 1fr 1fr 1fr}
 .compare-head{background:var(--bg2);border-bottom:1px solid var(--line)}
@@ -86,6 +91,7 @@ section{padding:28px 0 8px}
   .compare-row>div{padding:8px 16px 10px;border-bottom:1px dashed var(--line2)}
   .compare-row>div:last-child{border-bottom:none}
 }
+/* chain sections */
 .chain{border:1px solid var(--line);border-radius:20px;overflow:hidden;background:var(--surface);margin-bottom:18px}
 .chain-head{padding:20px 20px 16px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:flex-start}
 .chain-head h3{margin:0;font-size:24px;line-height:1.2;letter-spacing:-.02em}
@@ -111,12 +117,14 @@ section{padding:28px 0 8px}
 .note{font-size:12.5px;color:var(--muted);line-height:1.6;margin-top:10px}
 .warn{margin:0 20px 20px;padding:12px 14px;border-radius:12px;background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-text);font-size:13.5px;line-height:1.7}
 .warn b{color:inherit}
+/* verdict */
 .verdict{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
 @media(max-width:760px){.verdict{grid-template-columns:1fr}}
 .v-card{border-radius:16px;padding:16px;border:1px solid var(--line);background:var(--bg2)}
 .v-card h4{margin:0 0 6px;font-size:15px}
 .v-card p{margin:0;font-size:14px;color:var(--muted);line-height:1.7}
 .v-card p strong{color:var(--text)}
+/* footer */
 footer{padding:24px 0 36px;border-top:1px solid var(--line);margin-top:12px}
 footer p{font-size:12.5px;color:var(--muted);line-height:1.8;margin:6px 0}
 .sources{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
@@ -131,20 +139,20 @@ footer p{font-size:12.5px;color:var(--muted);line-height:1.8;margin:6px 0}
 <div class="wrap">
   <header class="hero">
     <div class="hero-top">
-      <span class="date-badge"><i></i> 2026年11月6日（金）公式サイト確認</span>
-      <span style="font-size:12.5px;color:var(--muted);font-weight:700">対象週：主に 11月3日発売・開始分</span>
+      <span class="date-badge"><i></i> 2026年11月24日（火）公式サイト確認</span>
+      <span style="font-size:12.5px;color:var(--muted);font-weight:700">対象週：11月16日〜11月23日</span>
     </div>
     <h1>コンビニ3社<br><span>今週のトピック比較</span></h1>
-    <p class="hero-lead">ローソン、セブン‐イレブン、ファミリーマートの公式サイトを同日に確認。<strong>今週は3社とも「周年」と「ポイント／アプリ施策」が中心</strong>で、違いが出たのはコラボの色と新商品の出し方でした。ローソンはエンタメ、セブンは食フェア、ファミマはプライチと朝割が強い週です。</p>
+    <p class="hero-lead"><strong>今週は3社とも「おトク」と「コラボ」が中心。</strong>ローソンは価格そのまま約50％増量の大型企画、セブンはたまごっち30周年、ファミマは薬屋のひとりごととBE:FIRSTの2大コラボが並びました。ブラックフライデー商戦も3社そろって動き出しています。</p>
     <div class="hero-meta">
-      <span class="chip l">● ローソン — 50周年 ＋ M!LK／ゼルダ</span>
-      <span class="chip s">● セブン‐イレブン — ラーメンフェア ＋ ストレンジャー・シングス</span>
-      <span class="chip f">● ファミリーマート — 45周年 ＋ 1個買うと1個もらえる</span>
+      <span class="chip l">● ローソン — 超ハッピーすぎ！チャレンジ（盛りすぎ24品）</span>
+      <span class="chip s">● セブン‐イレブン — たまごっち30周年フェア</span>
+      <span class="chip f">● ファミリーマート — 薬屋のひとりごと＋BE:FIRST</span>
     </div>
     <div class="summary">
-      <article class="sum-card"><div class="bar l"></div><h3 style="color:var(--lawson)">LAWSON</h3><p><b>新商品 36品（11/3）＋ 8品（11/2）。</b>グルメフェア連動のチーズ系と、からあげクンの限定味が目立つ。Pontaパス無料ドリンクは 11/9 まで。</p></article>
-      <article class="sum-card"><div class="bar s"></div><h3 style="color:var(--seven)">SEVEN-ELEVEN</h3><p><b>地域別に順次発売。</b>ラーメンフェアと Netflix コラボ16品が軸。セブンカフェ累計100億杯の記念企画も予告中。</p></article>
-      <article class="sum-card"><div class="bar f"></div><h3 style="color:var(--fami)">FAMILY MART</h3><p><b>新商品 60点超（11/3〜11/9）。</b>量では3社で最多級。45周年大感謝祭は 11/11 が山場で、同額ポイント還元の抽選あり。</p></article>
+      <article class="sum-card"><div class="bar l"></div><h3 style="color:var(--lawson)">LAWSON</h3><p><b>「盛りすぎ」21品＋「濃すぎ」3品、計24品</b>を 11/17〜30 に展開。八天堂コラボも2週連続。</p></article>
+      <article class="sum-card"><div class="bar s"></div><h3 style="color:var(--seven)">SEVEN-ELEVEN</h3><p><b>たまごっち30周年フェアが軸。</b>11/26 からのブラックフライデー揚げ物半額も発表。</p></article>
+      <article class="sum-card"><div class="bar f"></div><h3 style="color:var(--fami)">FAMILY MART</h3><p><b>11/24開始のコラボ2本</b>（薬屋のひとりごと、BE:FIRST）が発表の中心。ブラック“フライ”デーは 11/17 開始。</p></article>
     </div>
     <div style="height:20px"></div>
   </header>
@@ -153,6 +161,7 @@ footer p{font-size:12.5px;color:var(--muted);line-height:1.8;margin:6px 0}
   <a href="#compare" class="active">一覧で比較</a><a href="#lawson">ローソン</a><a href="#seven">セブン‐イレブン</a><a href="#famima">ファミリーマート</a><a href="#verdict">目的別・選び方</a>
 </div></div></nav>
 <main class="wrap">
+  <!-- COMPARE -->
   <section id="compare">
     <div class="sec-head"><h2>一覧で比較</h2><p>公式サイト掲載内容に基づく／価格は税込（セブンは税抜＋税込併記形式）</p></div>
     <div class="toolbar" role="group" aria-label="強調表示">
@@ -166,151 +175,149 @@ footer p{font-size:12.5px;color:var(--muted);line-height:1.8;margin:6px 0}
       <div class="compare-head"><div>項目</div><div>🏪 ローソン</div><div>🏪 セブン‐イレブン</div><div>🏪 ファミリーマート</div></div>
       <div class="compare-row">
         <div>今週の顔</div>
-        <div data-col="lawson"><span class="tag l">50周年</span><b>「ローソンでハピろー！」50周年フェア ＋ グルメフェア</b><span>「香るバターととろーりチーズのグルメフェア」を新商品と連動。対象商品100円引クーポンあり。</span></div>
-        <div data-col="seven"><span class="tag s">フェア</span><b>ラーメンフェア「今日はどれにする？」</b><span>とみ田・飯田商店など監修麺が並ぶ。あわせて TVCM 新シリーズ「なにがあるかな、セブン‐イレブン。」公開中。</span></div>
-        <div data-col="fami"><span class="tag f">45周年</span><b>45周年 ファミペイ大感謝祭（11/1〜11/11）</b><span>11/11 は税込111円以上でゲーム挑戦権、同額相当ポイントが当たる仕組み（上限10万ポイント）。</span></div>
+        <div data-col="lawson"><span class="tag l">大型企画</span><b>超ハッピーすぎ！チャレンジ（11/17〜30）</b><span>価格そのまま約50％増量「盛りすぎ」21品＋約50％濃い「濃すぎ」3品。日用品まで対象。</span></div>
+        <div data-col="seven"><span class="tag s">30周年</span><b>たまごっち30周年コラボフェア（11/13〜）</b><span>コラボ商品6品、限定グッズ、LINEキャンペーン。一番くじは 11/21〜。</span></div>
+        <div data-col="fami"><span class="tag f">コラボ</span><b>『劇場版 薬屋のひとりごと』コラボ（11/24〜）</b><span>SCRAP謎解き＋描き下ろし景品。劇場版は 12/11 公開。</span></div>
       </div>
       <div class="compare-row">
         <div>おトク</div>
-        <div data-col="lawson"><b>Pontaパス会員：PET飲料600ml 1本無料</b><span>11/3〜11/9、天然水は対象外。アプリ新規連携でマチカフェコーヒー（S）無料券（11/23まで）。</span></div>
-        <div data-col="seven"><b>セブン‐イレブンくじ（11/6〜11/12）</b><span>税込711円ごとにシリアル付与、LINE応募・4コース。おにぎり・寿司2個＋ドリンク1本でドリンク1本実質無料のセット施策も（期間は一覧テキストに表示なし）。</span></div>
-        <div data-col="fami"><b>1個買うと、1個もらえる（11/3〜11/9）</b><span>朝ファミマのコンビ割は 5〜11時、対象のおむすび／パン＋飲料で税込250円。中華まん＋コカ・コーラで100円引きは 11/9 まで。</span></div>
+        <div data-col="lawson"><b>盛りすぎ＝実質値下げ</b><span>例：プレミアムロールケーキ 214円で総重量約50％増、でからあげクン6個入 288円。</span></div>
+        <div data-col="seven"><b>中華まん2個で60円引き（11/18〜22）</b><span>ブラックフライデーで揚げ物4品が日替わり半額（11/26〜29）。</span></div>
+        <div data-col="fami"><b>ブラック“フライ”デー（11/17〜）</b><span>ファミチキなど揚げ物・お惣菜2個ごとに次回96円引きクーポン。</span></div>
       </div>
       <div class="compare-row">
         <div>コラボ</div>
-        <div data-col="lawson"><b>M!LK ＋『ゼルダの伝説 時のオカリナ』</b><span>どちらも 11/3 開始。M!LKは 11/23 まで（応募 11/30 まで）、ゼルダはクリアファイル先着配布や一番くじなど。</span></div>
-        <div data-col="seven"><b>Netflix『ストレンジャー・シングス』10周年 — 全16品</b><span>ドーナツ3種 各238円、ヘルファイアパン 258円、ブラック豚骨まぜそば 298円ほか。スタンプラリーと X キャンペーンも。</span></div>
-        <div data-col="fami"><b>スヌーピー／パンどろぼう／ジョジョ</b><span>スヌーピーは 11/9 まで。パンどろぼうは 11/10 から全国約16,500店、ジョジョのコンビニエンスウェアはオンライン 11/6〜。</span></div>
+        <div data-col="lawson"><b>Uchi Café×八天堂 カスタードスイーツ4品</b><span>2週連続発売（11/17・11/24）。</span></div>
+        <div data-col="seven"><b>たまごっち30周年</b><span>セブンネット限定のKalitaコラボも。</span></div>
+        <div data-col="fami"><b>薬屋のひとりごと＋BE:FIRST＋ドラクエ</b><span>薬屋のひとりごと（11/24〜）、BE:FIRSTクリスマスコラボ商品6種（11/24〜）、ドラクエ「スライムまん」（11/24〜）。</span></div>
       </div>
       <div class="compare-row">
         <div>新商品</div>
-        <div data-col="lawson"><b>11/3：36品 ／ 11/2：8品</b><span>手巻寿司 まぐろたたき 279円、マッケンチーズバーガー 699円、からあげクン やきいも味 238円など。</span></div>
-        <div data-col="seven"><b>11/3以降、地域別に順次発売</b><span>焼きさば御飯（もち麦）398円［北海道・東北・関東］、手巻寿司 まぐろたたきわさび醤油巻 258円［ほぼ全国］など。地域で品ぞろえが異なる。</span></div>
-        <div data-col="fami"><b>11/3〜11/9：60点超</b><span>ぼんご監修 大きなおむすび 338円、からアゲ串 180円（全国）、SUSURU TV. 濃厚無双ラーメン 698円［北海道・東北・関東］など。</span></div>
+        <div data-col="lawson"><b>11/17発売の麺4品 ＋ 八天堂2品</b><span>背徳の旨辛チーズミートクリーム、ロメスパバルボア監修ミートソース、ShinShin監修明太焼ラーメン、魁力屋監修焼きめし＆焼ラーメン。</span></div>
+        <div data-col="seven"><b>11/17〜 新作スイーツ</b><span>ホイップ好きのためのプリンケーキ 388.80円、まぜまぜスイーツ アサイー＆ヨーグルト 429.84円、しろもちたい焼き カスタードクリーム 181.44円（11/19〜）。セブンプレミアム クッキーナッツバー 235円。</span></div>
+        <div data-col="fami"><b>おむすび新旋風（11/24発売）</b><span>久世福商店コラボ全4種。6層の濃厚オペラケーキ〜ヘーゼルナッツ塩キャラメル〜（11/17〜）も。</span></div>
       </div>
       <div class="compare-row">
         <div>予約・季節</div>
-        <div data-col="lawson"><b>おせち・クリスマスケーキ予約中</b><span>おせち早期店頭予約は 12/10 18:00 まで、アプリ予約は 12/23 まで。早期割引対象品は 2,000円引き。</span></div>
-        <div data-col="seven"><b>クリスマスケーキ／お歳暮／年賀状</b><span>クリスマスケーキ予約、お歳暮ギフトセール、年賀状印刷・年賀はがき予約、七草コース予約を同時展開。</span></div>
-        <div data-col="fami"><b>おせち・クリスマス予約中</b><span>おせち早期割引は 11/30 AM9:00 まで。氣志團×ファミマ 新年4649福袋（税込4,649円）はオンライン抽選、申込 11/6〜11/23。</span></div>
+        <div data-col="lawson"><b>おせち・クリスマスケーキ予約中</b><span>おせち早期店頭予約は 12/10 18:00 まで。</span></div>
+        <div data-col="seven"><b>クリスマスケーキ予約中</b><span>冬のご褒美アイス2品を 11/24〜 数量限定発売（発表 11/17）。</span></div>
+        <div data-col="fami"><b>クリスマス全66商品予約中</b><span>受取 12/20〜25。おせち早期割引は 11/30 AM9:00 まで。</span></div>
       </div>
       <div class="compare-row">
         <div>お知らせ</div>
-        <div data-col="lawson"><b>不正アクセス・個人情報漏えいの可能性</b><span>ローソンアプリ／ローソンID／WEB会員に関するお知らせを掲載。あわせて共通利用規約等の改定も。</span></div>
-        <div data-col="seven"><b>価格改定／なりすまし注意</b><span>食品・商品・サービスの価格改定のお知らせと、公式をかたるアカウント・メール・SMSへの注意喚起。</span></div>
-        <div data-col="fami"><b>なりすまし注意（2026-10-30）</b><span>ファミリーマートおよび関係会社を装う迷惑メール・SNS・サイト等についての注意喚起。</span></div>
+        <div data-col="lawson"><b>郵便局でローソン商品のネット注文が可能に</b><span>11/20発表、11/24から石川・福井の14郵便局で実験開始。宮城県にアバター接客を初導入（11/18発表）。</span></div>
+        <div data-col="seven"><b>「21時にアイス」を発表（11/20）</b><span>夜のおうち時間向けスイーツ。価格改定／なりすまし注意は継続掲載。</span></div>
+        <div data-col="fami"><b>大谷翔平選手の新TVCM「香る！おむすび新旋風。」篇</b><span>11/24〜放映（発表 11/20）。なりすまし注意は継続掲載。</span></div>
       </div>
     </div>
-    <p class="note">※ セブン‐イレブンはキャンペーンの多くが画像内表示のため、一覧テキストだけでは期間が確認できないものがあります（上表ではその旨を明記）。ローソンの来週先行分（11/10発売）は各社詳細に含めています。</p>
+    <p class="note">※ 対象週は 11/16〜11/23（発表日・発売日ベース）。11/24開始の企画は、対象週内に発表されたものを含めています。価格はすべて税込で記載しています。</p>
   </section>
+  <!-- LAWSON -->
   <section id="lawson">
     <article class="chain">
       <div class="chain-head l">
-        <div><h3><small>LAWSON</small>ローソン</h3><p>エンタメとグルメフェアの二枚看板。アプリ／Ponta まわりの無料・割引が今週の実利です。</p></div>
-        <span class="pill">新商品 36品（11/3）</span>
+        <div><h3><small>LAWSON</small>ローソン</h3><p>価格そのまま約50％増量が主役の週。スイーツは八天堂、麺も4品同時発売と新商品も厚めです。</p></div>
+        <span class="pill">盛りすぎ21品＋濃すぎ3品</span>
       </div>
       <div class="chain-grid">
         <div class="col"><h4>キャンペーン・フェア</h4><ul>
-          <li><strong>M!LKキャンペーン（ローソン研究所）</strong>：11/3〜11/23、応募は11/30まで。Ponta／dポイント会員限定、アプリのたまるよスタンプ、オリジナルフード（11/3より順次）、AR、グッズ、コラボ店舗など。</li>
-          <li><strong>『ゼルダの伝説 時のオカリナ』</strong>：11/3 朝7時開始。クリアファイル先着配布、特別装飾店舗（アキバトリム店）、Switch 2 ソフト購入で抽選100名、一番くじ「ハイラルコレクション」等。</li>
-          <li><strong>Pontaパス会員限定</strong>：11/3〜11/9、オリジナルPET飲料 各種600ml 1本無料（天然水は対象外）。初回加入30日無料。</li>
-          <li><strong>グルメフェア連動</strong>：引用ポストキャンペーン 11/6〜11/12（抽選1名に QUOカードPay 10,000円分）、対象商品100円引アプリクーポン。</li>
-          <li>その他トップ掲載：Lガチャ、無印良品、SDGsハンドブック2026。予告に学園アイドルマスター、崩壊：スターレイルなど。</li>
+          <li><strong>超ハッピーすぎ！チャレンジ（11/17〜30、一部11/16〜）</strong>：「盛りすぎ」21品＋「濃すぎ」3品＝計24品、価格据え置き。日用品も対象（ロングタオル 380円、マスク 328円）。第2弾は 11/23〜24（ソース焼そば 559円、1日分の野菜ちゃんぽん 599円、バスチー 324円、高菜明太おにぎり 203円ほか）。</li>
+          <li><strong>Uchi Café×八天堂 カスタードスイーツ</strong>：11/17 第1弾（クロッカンシュー とろけるカスタード 257円、とろ～りカスタードタルト 292円）、11/24 第2弾（ふわしゅわカスタードシフォン 259円、カスタード大福 225円）。引用ポストキャンペーン 11/18〜11/24（QUOカードPay 10,000円分 抽選1名）。</li>
+          <li><strong>郵便局でローソン商品のネット注文が可能に（11/20発表）</strong>：11/24から石川県・福井県の14郵便局で実験開始。買い物不便の解消を目指す取り組み。</li>
+          <li><strong>宮城県に「アバター接客」を初導入</strong>（11/18発表）。</li>
         </ul></div>
         <div class="col"><h4>今週の新商品 — 抜粋（税込）</h4><ul class="price-list">
-          <li><span>手巻寿司 まぐろたたき</span><span class="price">279円</span></li>
-          <li><span>生パスタ 濃厚カルボナーラ</span><span class="price">646円</span></li>
-          <li><span>マッケンチーズバーガー</span><span class="price">699円</span></li>
-          <li><span>からあげクン やきいも味 ／ M!LKのミルクティー味</span><span class="price">238円 ／ 268円</span></li>
-          <li><span>とろ〜りチーズのモツ鍋うどん</span><span class="price">730円</span></li>
-          <li><span>THE_B監修 プレミアムアサイーボウル</span><span class="price">464円</span></li>
-          <li><span>バスチー（11/2発売）</span><span class="price">324円</span></li>
-          <li><span>満腹濃厚豚ラーメン（11/2発売）</span><span class="price">745円</span></li>
+          <li><span>盛りすぎ！具！おにぎり ポーク玉子</span><span class="price">343円</span></li>
+          <li><span>盛りすぎ！Uchi Café プレミアムロールケーキ</span><span class="price">214円</span></li>
+          <li><span>でからあげクン 夢のMIX味 6個入</span><span class="price">288円</span></li>
+          <li><span>盛りすぎ！Uchi Café バスチー（11/23夕方〜）</span><span class="price">324円</span></li>
+          <li><span>Uchi Café×八天堂 クロッカンシュー とろけるカスタード</span><span class="price">257円</span></li>
+          <li><span>Uchi Café×八天堂 とろ～りカスタードタルト</span><span class="price">292円</span></li>
+          <li><span>背徳の旨辛 チーズミートクリーム（11/17発売）</span></li>
+          <li><span>ロメスパバルボア監修 ミートソース（11/17発売）</span></li>
         </ul>
-        <p class="note">研究所おすすめ6品：手巻寿司 まぐろたたき、生パスタ 濃厚カルボナーラ、炭火香る！豚バラ焼 289円、地鶏だし塩らーめん 288円、ティーグランデ3種 各179円、アサイーボウル。来週先行（11/10）：醤油ラーメン 565円、麻婆豆腐 699円、ミルクプリン 152円。</p>
+        <p class="note">盛りすぎ商品はローソンストア100を除く全国約14,000店。沖縄・ナチュラルローソンでは一部取扱いなし。</p>
         </div>
       </div>
-      <div class="warn"><b>重要なお知らせ：</b> ローソンアプリ・ローソンID・ローソンWEB会員への不正アクセス及び個人情報漏えいの可能性についてのお知らせが掲載されています。利用規約等の改定のお知らせもあわせて確認を。</div>
     </article>
   </section>
+  <!-- SEVEN -->
   <section id="seven">
     <article class="chain">
       <div class="chain-head s">
-        <div><h3><small>SEVEN-ELEVEN</small>セブン‐イレブン</h3><p>「食」のフェアが厚い週。ラーメンと地域フェア予告、Netflixコラボが並びます。商品は地域別発売に注意。</p></div>
-        <span class="pill">コラボ全16品 ／ 地域別発売</span>
+        <div><h3><small>SEVEN-ELEVEN</small>セブン‐イレブン</h3><p>たまごっち30周年フェアが軸。夜スイーツとブラックフライデー半額の発表も重なった週です。</p></div>
+        <span class="pill">たまごっち30周年 ／ 11/17〜新作スイーツ</span>
       </div>
       <div class="chain-grid">
         <div class="col"><h4>フェア・キャンペーン</h4><ul>
-          <li><strong>ラーメンフェア「今日はどれにする？」</strong>：中華蕎麦とみ田監修 炒め野菜盛りつけ麺 698円、飯田商店監修 チャーシュー麺 648円、ラーメンWalker監修 皿中華そば 598円 等（沖縄除く全国）。</li>
-          <li><strong>Netflix『ストレンジャー・シングス』10周年コラボ 全16品</strong>：ドーナツ、パン、まぜそば、ステッカー付き菓子など。スタンプラリーと X キャンペーン（ブランケット）も。</li>
-          <li><strong>食育×地域 応援フェア</strong>：11/10〜11/23、全国13エリア同時開催、ご当地食材・地域メニュー（予告）。</li>
-          <li><strong>セブン‐イレブンくじ</strong>：11/6〜11/12、税込711円ごとにシリアル付与、LINE応募、4コース。コカ・コーラ V ステッカーは 11/3 10:00〜11/16、対象2本で1枚（各店先着14枚）。</li>
-          <li><strong>セブンカフェ累計100億杯達成（2026年10月）</strong>：11月1日を「セブンカフェの日」に制定。ステッカーや抽選（ペアグラス2,026名）予告、新ブレンド「選べる青 セレクトブレンド」。</li>
+          <li><strong>たまごっち30周年コラボフェア（11/13〜順次）</strong>：コラボ商品全6品（まめっちのカスタード＆ミルククリームクレープ 213.84円、みゃおっちのいちごソースとミルクのどら焼 237.60円、たまごっちのチーズ肉まん 198.72円ほか）。対象商品購入で限定グッズ、LINEキャンペーン（11/13〜12/2）、一番くじ 11/21〜（781円）。</li>
+          <li><strong>ブラックフライデー揚げ物半額（11/26〜29、発表11/16）</strong>：若鶏のからあげ、五目春巻、アメリカンドッグ、ななチキを日替わり単品半額。</li>
+          <li><strong>中華まん2個で60円引き</strong>（11/18〜22、5日間）。</li>
+          <li><strong>「21時にアイス」（11/20発表）</strong>：『21時にアイス チョコクッキー』『21時にアイス 贅沢いちご』など夜のおうち時間向けスイーツ。</li>
+          <li><strong>冬のご褒美アイス発表（11/17）</strong>：セブンプレミアム 贅沢チョコがけブラウニーサンド、ハーゲンダッツ スペシャリテジャポネ 抹茶ショコラタルト〜ベリーとともに〜（11/24〜数量限定）。</li>
         </ul></div>
-        <div class="col"><h4>今週の新商品 — 抜粋（税込表示）</h4><ul class="price-list">
-          <li><span>焼きさば御飯（もち麦）［北海道・東北・関東］</span><span class="price">398円</span></li>
-          <li><span>麻婆茄子丼</span><span class="price">498円</span></li>
-          <li><span>もち麦おむすび 3種きのこ</span><span class="price">138円</span></li>
-          <li><span>栗の炊き込みご飯おむすび［埼玉・千葉・東京・神奈川］</span><span class="price">198円</span></li>
-          <li><span>ガーリックトマトのグリルチキン弁当</span><span class="price">648円</span></li>
-          <li><span>手巻寿司 まぐろたたきわさび醤油巻［ほぼ全国］</span><span class="price">258円</span></li>
-          <li><span>ご褒美サンド 厚切りヒレカツ（11/4以降）</span><span class="price">350円</span></li>
-          <li><span>バターチキンカレー</span><span class="price">550円</span></li>
+        <div class="col"><h4>今週の新商品 — 抜粋（税込）</h4><ul class="price-list">
+          <li><span>ホイップ好きのためのプリンケーキ（11/17〜）</span><span class="price">388.80円</span></li>
+          <li><span>まぜまぜスイーツ アサイー＆ヨーグルト わらびもち入り（11/17〜）</span><span class="price">429.84円</span></li>
+          <li><span>しろもちたい焼き カスタードクリーム（11/19〜、一部地域）</span><span class="price">181.44円</span></li>
+          <li><span>セブンプレミアム クッキーナッツバー（11/17）</span><span class="price">235円</span></li>
+          <li><span>セブンカフェ スムージー 洋梨（11/17〜）</span></li>
+          <li><span>セブンプレミアム 枝豆と鮭のクリームうどん（11/17〜）</span><span class="price">170.64円</span></li>
+          <li><span>お店で焼いた フォカッチーズ（11/17〜、セブンカフェ ベーカリー）</span></li>
+          <li><span>金沢兼六庵 和三盆のあんころ餅（11/17〜）</span><span class="price">213.84円</span></li>
         </ul>
-        <p class="note">セブンは税抜＋税込の併記形式で掲載されています。ブリトーセールは 11/11 から予告。その他 PayPayクーポン、プライチ、おかわりクーポン等は画像内表示が多く、期間は一覧テキストで未確認のものがあります。</p>
+        <p class="note">セブンは税抜＋税込の併記形式で掲載されているため、税込側を記載。地域限定商品あり。</p>
         </div>
       </div>
-      <div class="warn"><b>重要なお知らせ：</b> 令和8年熊本地震に関するお知らせ、食品・商品・サービスの価格改定、なりすましアカウント／悪意のあるメール・SMSへの注意、セブンカフェのゴミ箱へのミルクカップ廃棄についてのお願いが掲載されています。</div>
     </article>
   </section>
+  <!-- FAMIMA -->
   <section id="famima">
     <article class="chain">
       <div class="chain-head f">
-        <div><h3><small>FAMILY MART</small>ファミリーマート</h3><p>おトク施策の数が最多。45周年の山場は 11/11、朝のコンビ割とプライチが日常使いで効きます。</p></div>
-        <span class="pill">新商品 60点超（11/3〜11/9）</span>
+        <div><h3><small>FAMILY MART</small>ファミリーマート</h3><p>11/24開始のコラボ2本が発表の中心。ブラック“フライ”デーとおむすび新旋風で、おトクも新商品も厚い週です。</p></div>
+        <span class="pill">コラボ2本 11/24開始</span>
       </div>
       <div class="chain-grid">
         <div class="col"><h4>キャンペーン・おトク</h4><ul>
-          <li><strong>45周年ファミペイ大感謝祭（11/1〜11/11）</strong>：11/11限定でファミペイ提示・税込111円以上ごとにゲーム挑戦権、当たりで同額相当の期間限定ポイント（上限10万ポイント）。同日限定100円引きクーポン3枚（例：ファミマルお茶 129円→29円）。期間中は毎日1名に11万円相当、1名に111万円相当の抽選も。</li>
-          <li><strong>1個買うと、1個もらえる</strong>：11/3〜11/9。</li>
-          <li><strong>朝ファミマのコンビ割</strong>：5〜11時、対象のおむすび／パン＋お茶・紅茶／コーヒーで税込250円。</li>
-          <li>ファミペイ払いゲーム（最大1,500円相当）11/5〜11/30、毎日挑戦ゲーム（最大500円相当）11/2〜11/30、dポイント11周年 総額1億円分山分け 11/1〜12/31。</li>
-          <li>毎週火曜セール（生たまご・ハム・納豆など20円引き）、毎週金曜セール（冷凍食品2個ごとに50円引き）。</li>
+          <li><strong>ファミマのブラック“フライ”デー（11/17〜、発表11/16）</strong>：ファミチキなど揚げ物・お惣菜2個買うごとに次回使える96円引きクーポン進呈。</li>
+          <li><strong>『劇場版 薬屋のひとりごと 亡妃の秘宝』コラボ（11/24〜、発表11/20）</strong>：対象のお菓子・ドリンク2品で限定景品（クリアケース、巾着ポーチ、カードミラー各4種）、SCRAP制作の謎解き、ファミペイスタンプ抽選、一番くじは 12/5〜。劇場版は 12/11 公開。</li>
+          <li><strong>BE:FIRSTコラボ商品全6種（11/24〜、発表11/19）</strong>：抹茶のタルト 298円、抹茶とチョコのフィナンシェ 210円、香ばし炒めの黄金玉子炒飯 598円、粗挽きソーセージのアラビアータ 578円（12/1〜）、バジルチキン 348円（12/1〜）、コク旨味噌油そば。ファミマプリント限定ブロマイド（11/24〜）、ファミペイスタンプキャンペーン（11/24〜12/25）。</li>
+          <li><strong>ドラゴンクエストモンスターズ4コラボ「スライムまん」（11/24〜、発表11/18）</strong>：出会えたらラッキーな「メタルスライムまん」も登場。</li>
+          <li><strong>おむすび新旋風（11/24発売、発表11/20）</strong>：久世福商店“初”のコンビニおむすびコラボ、「具入り」で進化した新感覚「焼おむすび」と共に全4種。大谷翔平選手の新TVCM「香る！おむすび新旋風。」篇も 11/24〜 放映。</li>
         </ul></div>
         <div class="col"><h4>今週の新商品 — 抜粋（税込）</h4><ul class="price-list">
-          <li><span>ぼんご監修 大きなおむすび 生たらこと鮭マヨネーズ［全国］</span><span class="price">338円</span></li>
-          <li><span>からアゲ串［全国］（11/3〜全国展開）</span><span class="price">180円</span></li>
-          <li><span>大盛！やみつき香ばし炒飯</span><span class="price">598円</span></li>
-          <li><span>3色そぼろ＆チキン南蛮弁当</span><span class="price">680円</span></li>
-          <li><span>SUSURU TV. 濃厚無双ラーメン［北海道・東北・関東］</span><span class="price">698円</span></li>
-          <li><span>味仙本店監修 台湾ラーメン［一部地域］</span><span class="price">630円</span></li>
-          <li><span>大きなショコラタルト</span><span class="price">258円</span></li>
-          <li><span>Afternoon Tea監修 ハーブティー 600ml</span><span class="price">129円</span></li>
+          <li><span>6層の濃厚オペラケーキ〜ヘーゼルナッツ塩キャラメル〜（11/17〜）</span></li>
+          <li><span>BE:FIRST 抹茶のタルト（11/24）</span><span class="price">298円</span></li>
+          <li><span>BE:FIRST 香ばし炒めの黄金玉子炒飯（11/24）</span><span class="price">598円</span></li>
+          <li><span>ファミマル Afternoon Tea監修 芳醇なアールグレイ紅茶クッキー（11/17）</span></li>
+          <li><span>でふぉキャラ シールグミ（薬屋のひとりごと）（11/23〜一部店舗）</span><span class="price">176円</span></li>
+          <li><span>ハンドクリーム 劇場版 薬屋のひとりごと（猫猫／壬氏）（11/24〜一部店舗）</span><span class="price">各880円</span></li>
         </ul>
-        <p class="note">特集：本気のチョコがけパン3種（10/20〜）、リュウジの至高のレシピ（10/27〜）。くじ・キャラもの：鬼滅の刃シールウエハース 154円、DISNEYクリスマスオーナメントくじ 880円、ハローキティ当りくじ 990円。</p>
+        <p class="note">クリスマス商品全66種は予約受付中（受取 12/20〜25）。おせち早期割引は 11/30 AM9:00 まで。</p>
         </div>
       </div>
-      <div class="warn"><b>重要なお知らせ：</b> ファミリーマートおよび関係会社を装う迷惑メール・SNS・サイト等について（2026-10-30）の注意喚起が掲載されています。</div>
     </article>
   </section>
+  <!-- VERDICT -->
   <section id="verdict">
     <div class="sec-head"><h2>目的別・選び方</h2><p>今週の掲載内容だけから見た使い分け</p></div>
     <div class="verdict">
-      <div class="v-card"><h4>💧 飲み物をタダでもらうなら</h4><p><strong>ローソン（〜11/9）</strong> — Pontaパス会員なら PET飲料600ml が1本無料。アプリ連携でコーヒー無料券も重なる週です。</p></div>
-      <div class="v-card"><h4>🍜 麺を食べ比べるなら</h4><p><strong>セブンとファミマ</strong> — セブンはとみ田／飯田商店のラーメンフェア、ファミマは SUSURU TV. と味仙監修が今週分に並びます。</p></div>
-      <div class="v-card"><h4>🛒 まとめ買いで得するなら</h4><p><strong>ファミマ（〜11/11）</strong> — プライチ、朝コンビ割250円、11/11 の同額ポイント抽選まで、施策が重なっています。</p></div>
+      <div class="v-card"><h4>🍗 揚げ物で得するなら</h4><p>セブンは <strong>11/26〜29 日替わり半額</strong>、ファミマは <strong>11/17〜 2個で96円引きクーポン</strong>。ローソンはでからあげクン6個入 288円。</p></div>
+      <div class="v-card"><h4>🍰 スイーツを楽しむなら</h4><p>ローソンは<strong>八天堂2週連続</strong>、セブンは<strong>ホイップ好きのためのプリンケーキ</strong>、ファミマは<strong>BE:FIRST監修6種</strong>。</p></div>
+      <div class="v-card"><h4>🎁 推し・コラボ狙いなら</h4><p>セブンは <strong>たまごっち30周年</strong>、ファミマは <strong>薬屋のひとりごと＋ドラクエ スライムまん</strong>、ローソンは <strong>八天堂</strong>。</p></div>
     </div>
     <div style="height:8px"></div>
     <div class="verdict">
-      <div class="v-card"><h4>🎁 推し・コラボ狙いなら</h4><p>ローソンは <strong>M!LK／ゼルダ</strong>、セブンは <strong>ストレンジャー・シングス16品</strong>、ファミマは <strong>11/10からのパンどろぼう</strong> が次の山場です。</p></div>
-      <div class="v-card"><h4>📅 予約を済ませるなら</h4><p>3社ともおせち・クリスマス受付中。割引期限は <strong>ファミマ 11/30 AM9:00、ローソン店頭 12/10 18:00</strong> と差があるので先に確認を。</p></div>
-      <div class="v-card"><h4>⚠️ 安全面で見落とさない</h4><p>ローソンは<strong>不正アクセス／個人情報漏えい可能性</strong>のお知らせ、セブンとファミマは<strong>なりすまし注意</strong>が今週も掲載中です。</p></div>
+      <div class="v-card"><h4>🍙 おむすびを買うなら</h4><p>ファミマは<strong>久世福商店コラボ「おむすび新旋風」11/24〜</strong>、ローソンは<strong>盛りすぎおにぎり2種</strong>。</p></div>
+      <div class="v-card"><h4>📅 予約を済ませるなら</h4><p>ファミマのクリスマス・おせち早期割引は <strong>11/30 AM9:00 まで</strong>。ローソンのおせち早期店頭予約は <strong>12/10 18:00 まで</strong>。</p></div>
+      <div class="v-card"><h4>🏪 ちょっと気になる動き</h4><p>ローソンの<strong>郵便局ネット注文実験（石川・福井、11/24〜）</strong>と<strong>宮城のアバター接客</strong>。買い物不便エリアへの広がりに注目。</p></div>
     </div>
   </section>
   <footer>
-    <p><strong>出典・確認方法</strong>：2026年11月6日にローソン、セブン‐イレブン、ファミリーマート各社の公式サイト（トップ／キャンペーン／新商品一覧／お知らせ）を確認して作成。価格は各社掲載の税込表記をそのまま記載しています（セブン‐イレブンは税抜＋税込併記形式のため、税込側を記載）。地域限定・期間限定の表記は掲載どおりに残しています。</p>
+    <p><strong>出典・確認方法</strong>：2026年11月24日にローソン、セブン‐イレブン、ファミリーマート各社の公式サイト（トップ／キャンペーン／新商品一覧／ニュースリリース）と報道を確認して作成。対象週は2026年11月16日〜11月23日（発表日・発売日ベース）。11月24日開始の企画は対象週内に発表されたものを含めています。価格は各社掲載の税込表記をそのまま記載しています（セブン‐イレブンは税抜＋税込併記形式のため、税込側を記載）。地域限定・期間限定の表記は掲載どおりに残しています。</p>
     <p>掲載内容は確認時点のものです。在庫・配布・クーポンは店舗や数量に限りがある場合があります。最新の条件は各社の公式サイトと店頭表示でご確認ください。</p>
-    <div class="sources"><span>出典：ローソン公式サイト</span><span>出典：セブン‐イレブン公式サイト</span><span>出典：ファミリーマート公式サイト</span><span>確認日：2026-11-06</span></div>
+    <div class="sources"><span>出典：ローソン公式サイト</span><span>出典：セブン‐イレブン公式サイト</span><span>出典：ファミリーマート公式サイト</span><span>確認日：2026-11-24</span></div>
   </footer>
 </main>
 <script>
@@ -330,6 +337,7 @@ footer p{font-size:12.5px;color:var(--muted);line-height:1.8;margin:6px 0}
       document.getElementById('compare').scrollIntoView({behavior:'smooth',block:'start'});
     });
   });
+  // nav active on scroll
   var links=document.querySelectorAll('.nav a');
   var secs=['compare','lawson','seven','famima','verdict'];
   function onScroll(){
