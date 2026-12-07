@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="data:,">
-<title>コンビニ3社 今週のトピック比較（2026年12月1日）</title>
+<title>コンビニ3社 今週のトピック比較（2026年12月8日）</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@700;900&display=swap" rel="stylesheet">
 <style>
@@ -35,6 +35,7 @@ html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--text);font-family:"Noto Sans JP",system-ui,-apple-system,"Hiragino Kaku Gothic ProN",sans-serif;line-height:1.75;font-size:15.5px}
 a{color:inherit}
 .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+/* hero */
 .hero{padding:28px 0 0;border-bottom:1px solid var(--line)}
 .hero-top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
 .date-badge{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;letter-spacing:.06em;border:1px solid var(--line);border-radius:999px;padding:6px 12px;background:var(--bg2)}
@@ -49,11 +50,13 @@ a{color:inherit}
 .chip.s{border-color:#f8d2ad;background:var(--seven-bg);color:var(--seven-dark)}
 .chip.f{border-color:#bfe8cc;background:var(--fami-bg);color:#14532d}
 @media (prefers-color-scheme: dark){.chip.f{color:#bbf7d0}}
+/* sticky nav */
 .nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb, var(--bg) 92%, transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .nav-inner{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding:10px 0}
 .nav-inner::-webkit-scrollbar{display:none}
 .nav a{flex-shrink:0;font-size:13.5px;font-weight:700;text-decoration:none;padding:8px 13px;border-radius:999px;color:var(--muted)}
 .nav a.active,.nav a:hover{background:var(--text);color:var(--bg)}
+/* summary strip */
 .summary{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:20px 0 0}
 @media(max-width:760px){.summary{grid-template-columns:1fr}}
 .sum-card{border:1px solid var(--line);border-radius:16px;padding:16px 16px 14px;background:var(--surface)}
@@ -62,10 +65,12 @@ a{color:inherit}
 .sum-card p b{color:var(--text)}
 .bar{height:4px;border-radius:99px;margin-bottom:12px}
 .bar.l{background:var(--lawson)} .bar.s{background:linear-gradient(90deg,var(--seven) 0 55%,var(--seven2) 55%)} .bar.f{background:linear-gradient(90deg,var(--fami) 0 55%,var(--fami2) 55%)}
+/* sections */
 section{padding:28px 0 8px}
 .sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:14px}
 .sec-head h2{font-size:22px;line-height:1.3;margin:0;font-weight:900;letter-spacing:-.02em}
 .sec-head p{margin:0;color:var(--muted);font-size:13.5px}
+/* compare table - desktop */
 .compare{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--surface);box-shadow:var(--shadow)}
 .compare-head,.compare-row{display:grid;grid-template-columns:148px 1fr 1fr 1fr}
 .compare-head{background:var(--bg2);border-bottom:1px solid var(--line)}
@@ -86,6 +91,7 @@ section{padding:28px 0 8px}
   .compare-row>div{padding:8px 16px 10px;border-bottom:1px dashed var(--line2)}
   .compare-row>div:last-child{border-bottom:none}
 }
+/* chain sections */
 .chain{border:1px solid var(--line);border-radius:20px;overflow:hidden;background:var(--surface);margin-bottom:18px}
 .chain-head{padding:20px 20px 16px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:flex-start}
 .chain-head h3{margin:0;font-size:24px;line-height:1.2;letter-spacing:-.02em}
@@ -111,12 +117,14 @@ section{padding:28px 0 8px}
 .note{font-size:12.5px;color:var(--muted);line-height:1.6;margin-top:10px}
 .warn{margin:0 20px 20px;padding:12px 14px;border-radius:12px;background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-text);font-size:13.5px;line-height:1.7}
 .warn b{color:inherit}
+/* verdict */
 .verdict{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
 @media(max-width:760px){.verdict{grid-template-columns:1fr}}
 .v-card{border-radius:16px;padding:16px;border:1px solid var(--line);background:var(--bg2)}
 .v-card h4{margin:0 0 6px;font-size:15px}
 .v-card p{margin:0;font-size:14px;color:var(--muted);line-height:1.7}
 .v-card p strong{color:var(--text)}
+/* footer */
 footer{padding:24px 0 36px;border-top:1px solid var(--line);margin-top:12px}
 footer p{font-size:12.5px;color:var(--muted);line-height:1.8;margin:6px 0}
 .sources{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
@@ -131,20 +139,20 @@ footer p{font-size:12.5px;color:var(--muted);line-height:1.8;margin:6px 0}
 <div class="wrap">
   <header class="hero">
     <div class="hero-top">
-      <span class="date-badge"><i></i> 2026年12月1日（火）公式サイト確認</span>
-      <span style="font-size:12.5px;color:var(--muted);font-weight:700">対象週：11月24日〜11月30日</span>
+      <span class="date-badge"><i></i> 2026年12月8日（火）公式サイト確認</span>
+      <span style="font-size:12.5px;color:var(--muted);font-weight:700">対象週：12月1日〜12月7日</span>
     </div>
     <h1>コンビニ3社<br><span>今週のトピック比較</span></h1>
-    <p class="hero-lead"><strong>今週は3社ともブラックフライデーと大型コラボが中心。</strong>セブンは揚げ物半額セールとちいかわ発表、ファミマはドラクエ『スライムまん』開始、ローソンはゴディバ過去最多20品の発表が並びました。</p>
+    <p class="hero-lead"><strong>今週は3社ともクリスマス商戦が本格化。</strong>セブンはちいかわフェア開始とチキンセール、ファミマはチョコ15種とBE:FIRST第2弾、ローソンはからあげクン黄金チキンと調理ロボラーメンが並びました。</p>
     <div class="hero-meta">
-      <span class="chip l">● ローソン — ゴディバコラボ発表（過去最多20品）</span>
-      <span class="chip s">● セブン‐イレブン — 揚げ物日替わり半額＋ちいかわ</span>
-      <span class="chip f">● ファミリーマート — ドラクエモンスターズ4コラボ開始</span>
+      <span class="chip l">● ローソン — からあげクン黄金チキン＋調理ロボラーメン</span>
+      <span class="chip s">● セブン‐イレブン — ちいかわフェア開始＋チキンセール</span>
+      <span class="chip f">● ファミリーマート — チョコだらけ15種＋BE:FIRST第2弾</span>
     </div>
     <div class="summary">
-      <article class="sum-card"><div class="bar l"></div><h3 style="color:var(--lawson)">LAWSON</h3><p><b>ゴディバ過去最多20品を発表。</b>12/1から順次発売。人気店監修グルメフェアも12/1開始。</p></article>
-      <article class="sum-card"><div class="bar s"></div><h3 style="color:var(--seven)">SEVEN-ELEVEN</h3><p><b>ブラックフライデーで揚げ物4品が日替わり半額（11/26〜29）。</b>ちいかわコラボも発表。</p></article>
-      <article class="sum-card"><div class="bar f"></div><h3 style="color:var(--fami)">FAMILY MART</h3><p><b>ドラクエモンスターズ4コラボ開始。</b>温かい麺で綾鷹無料券も11/24〜。</p></article>
+      <article class="sum-card"><div class="bar l"></div><h3 style="color:var(--lawson)">LAWSON</h3><p><b>からあげクン黄金チキン味が12/1発売。</b>1個増量は12/1〜7。調理ロボのラーメン5品も発表。</p></article>
+      <article class="sum-card"><div class="bar s"></div><h3 style="color:var(--seven)">SEVEN-ELEVEN</h3><p><b>ちいかわフェアが12/3から本格開始。</b>チキン2個で50円引きは12/4〜10。</p></article>
+      <article class="sum-card"><div class="bar f"></div><h3 style="color:var(--fami)">FAMILY MART</h3><p><b>『ファミマがチョコだらけ！』過去最大15種が12/1〜。</b>BE:FIRST第2弾も12/1発売。</p></article>
     </div>
     <div style="height:20px"></div>
   </header>
@@ -153,6 +161,7 @@ footer p{font-size:12.5px;color:var(--muted);line-height:1.8;margin:6px 0}
   <a href="#compare" class="active">一覧で比較</a><a href="#lawson">ローソン</a><a href="#seven">セブン‐イレブン</a><a href="#famima">ファミリーマート</a><a href="#verdict">目的別・選び方</a>
 </div></div></nav>
 <main class="wrap">
+  <!-- COMPARE -->
   <section id="compare">
     <div class="sec-head"><h2>一覧で比較</h2><p>公式サイト掲載内容に基づく／価格は税込（セブンは税抜＋税込併記形式）</p></div>
     <div class="toolbar" role="group" aria-label="強調表示">
@@ -166,140 +175,149 @@ footer p{font-size:12.5px;color:var(--muted);line-height:1.8;margin:6px 0}
       <div class="compare-head"><div>項目</div><div>🏪 ローソン</div><div>🏪 セブン‐イレブン</div><div>🏪 ファミリーマート</div></div>
       <div class="compare-row">
         <div>今週の顔</div>
-        <div data-col="lawson"><span class="tag l">大型コラボ</span><b>ゴディバコラボ発表（過去最多20品、12/1〜順次）</b><span>クリスマスケーキ2品を含む20品。スイーツ以外にも初進出。</span></div>
-        <div data-col="seven"><span class="tag s">半額セール</span><b>ブラックフライデー揚げ物日替わり半額（11/26〜29）</b><span>人気の揚げ物4品が日替わりで半額。</span></div>
-        <div data-col="fami"><span class="tag f">コラボ</span><b>『ドラゴンクエストモンスターズ4』コラボ開始（11/24〜）</b><span>「スライムまん」などコラボ企画がスタート。</span></div>
+        <div data-col="lawson"><span class="tag l">期間限定</span><b>からあげクン 黄金チキン味・レッド味（12/1〜）</b><span>3年連続の黄金チキン味に、今年は辛口のレッド味が初登場。1個増量は12/1〜7。</span></div>
+        <div data-col="seven"><span class="tag s">コラボフェア</span><b>『ちいかわ』コラボフェア本格開始（12/3〜）</b><span>コラボ商品全12アイテムは12/1から順次発売、中華まんは12/3から。</span></div>
+        <div data-col="fami"><span class="tag f">チョコ企画</span><b>『ファミマがチョコだらけ！』過去最大15種（12/1〜）</b><span>シュークリームやクレープ、パン、ドリンクまでチョコ尽くし。</span></div>
       </div>
       <div class="compare-row">
         <div>おトク</div>
-        <div data-col="lawson"><b>ローソンストア100「100円から選べるおせち」</b><span>100円（税込108円）を10品に拡充（発表11/25）。</span></div>
-        <div data-col="seven"><b>揚げ物4品が日替わり半額</b><span>ブラックフライデー（11/26〜29）。</span></div>
-        <div data-col="fami"><b>温かい麺1品で綾鷹無料引換券（11/24〜12/7）</b><span>＋「1個買うと1個もらえる」（11/24〜30）。</span></div>
+        <div data-col="lawson"><b>からあげクン全品1個増量（12/1〜7）</b><span>12/8〜14は対象商品購入でドリンク無料券（第2弾）。</span></div>
+        <div data-col="seven"><b>対象チキン2個で50円引き（12/4〜10）</b><span>ななチキ・揚げ鶏・ザクチキなど、組み合わせ自由。4個で100円引き。</span></div>
+        <div data-col="fami"><b>『1個買うと1個もらえる』引換期間（12/1〜7）</b><span>先週の対象商品の引換は今週まで。BE:FIRSTファミペイスタンプは12/25まで。</span></div>
       </div>
       <div class="compare-row">
         <div>コラボ</div>
-        <div data-col="lawson"><b>ゴディバ（20品）</b><span>過去最多。12/1から順次発売。</span></div>
-        <div data-col="seven"><b>ちいかわ（全12アイテム）</b><span>商品は11/30から順次、フェアは12/3から。</span></div>
-        <div data-col="fami"><b>ドラクエモンスターズ4</b><span>スライムまん、チップス、ふくびき所スペシャルなど。</span></div>
+        <div data-col="lawson"><b>ゴディバ20品が12/1から販売開始</b><span>先週発表の過去最多20品。人気店監修グルメフェア11品も12/1開始。</span></div>
+        <div data-col="seven"><b>ちいかわ（全12アイテム）</b><span>フェア12/3〜、LINEシリアル応募12/3〜18、スタンプラリー12/26〜。</span></div>
+        <div data-col="fami"><b>BE:FIRST（第2弾 12/1）</b><span>LEO監修アラビアータ、SOTA監修バジルチキン。ファミペイスタンプでサイン入りポスターなどが当たる。</span></div>
       </div>
       <div class="compare-row">
         <div>新商品</div>
-        <div data-col="lawson"><b>人気店監修グルメフェア 計11品（12/1〜）</b><span>外食企業9社とコラボレーション。</span></div>
-        <div data-col="seven"><b>さつまいも御飯幕の内 645円、札幌すみれ監修 濃厚しおラーメン 626円（11/25〜）ほか</b><span>弁当・麺・スイーツの新商品が厚い週。</span></div>
-        <div data-col="fami"><b>1/3日分野菜のちゃんぽん 598円、大盛 辛みそまぜそば 498円（11/24）</b><span>温かい麺の新商品。</span></div>
+        <div data-col="lawson"><b>明太唐揚のり弁当 545円、旨塩だれの炙り豚カルビ弁当 545円（12/1〜）ほか</b><span>サラダスープやグラタンコロッケバーガーも。</span></div>
+        <div data-col="seven"><b>牛肉の旨み ビーフシチュードリア 645円、バゲットサンド ローストビーフ 496円（12/2〜）ほか</b><span>鶏めし、たらこクリームパスタ、ミニかまくらも登場。</span></div>
+        <div data-col="fami"><b>ザクほろシュー 285円、もちもちショコラクレープ 278円（12/1〜）ほか</b><span>チョコだらけ15種の一角。ファミから麻辣味 118円も12/1発売。</span></div>
       </div>
       <div class="compare-row">
         <div>予約・季節</div>
-        <div data-col="lawson"><b>おせち早期店頭予約 12/10 18:00まで</b><span>ゴディバのクリスマスケーキも登場。</span></div>
-        <div data-col="seven"><b>ちいかわフェア 12/3〜、クリスマスケーキ予約中</b><span>商品は11/30から順次発売。</span></div>
+        <div data-col="lawson"><b>おせち早期店頭予約 12/10 18:00まで</b><span>ゴディバのクリスマスケーキも予約受付中。</span></div>
+        <div data-col="seven"><b>ちいかわ エニマイくじ 12/12〜</b><span>クリスマスケーキ予約受付中。ふたつきマグカップは店頭予約12/3〜18。</span></div>
         <div data-col="fami"><b>クリスマス商品予約中（受取 12/20〜25）</b><span>全66商品が対象。</span></div>
       </div>
       <div class="compare-row">
         <div>お知らせ</div>
-        <div data-col="lawson"><b>ゴディバ発表会（11/27）</b><span>専務 藤井均氏「100周年イヤーを締めくくる特別な企画」。</span></div>
-        <div data-col="seven"><b>ちいかわコラボ発表（11/24）</b><span>揚げ物半額の初日はからあげ約630万パック突破（報道）。</span></div>
-        <div data-col="fami"><b>ドラクエ ふくびき所スペシャル 11/28〜</b><span>ファミマ限定で展開。</span></div>
+        <div data-col="lawson"><b>調理ロボットラーメン発表（12/2）</b><span>TechMagicのI-Robo 2で作るラーメン5品、3店舗で12/3から順次。</span></div>
+        <div data-col="seven"><b>チキンセール発表（12/3）</b><span>対象5品、2個で50円引き。12/4〜10の7日間限定。</span></div>
+        <div data-col="fami"><b>ホイップクリームパン9種を発表</b><span>スタッフ発案、応募3,378件。12/8からエリア別に発売。</span></div>
       </div>
     </div>
-    <p class="note">※ 対象週は 11/24〜11/30（発表日・発売日ベース）。価格はすべて税込で記載しています。</p>
+    <p class="note">※ 対象週は 12/1〜12/7（発表日・発売日ベース）。価格はすべて税込で記載しています。</p>
   </section>
+  <!-- LAWSON -->
   <section id="lawson">
     <article class="chain">
       <div class="chain-head l">
-        <div><h3><small>LAWSON</small>ローソン</h3><p>ゴディバ過去最多20品の発表が主役。外食9社とのグルメフェアも12/1開始です。</p></div>
-        <span class="pill">ゴディバ20品 ／ グルメフェア11品</span>
+        <div><h3><small>LAWSON</small>ローソン</h3><p>からあげクン黄金チキン味の発売と、調理ロボットで作るラーメン5品の発表が主役。ゼルダの一番くじも12/5に登場です。</p></div>
+        <span class="pill">からあげクン増量 ／ ロボットラーメン</span>
       </div>
       <div class="chain-grid">
         <div class="col"><h4>キャンペーン・フェア</h4><ul>
-          <li><strong>「ゴディバ」コラボ商品を発表（11/27発表、12/1から順次発売）</strong>：過去最多の20品（クリスマスケーキ2品を含む）。ゴディバ創業100周年の節目。カレーや中華まんなどスイーツ以外のカテゴリーにも初進出。「プチラグジュアリー」がテーマ。ローソンとゴディバのコラボは2017年6月から、シリーズ累計販売数 約9000万個。</li>
-          <li><strong>人気店監修グルメフェア（発表11/30、12/1開始）</strong>：外食企業9社とコラボレーションした計11品。グリル満天星監修「大人様プレート」、吉野家の牛丼おにぎりなど。全国のローソン約1万4,000店。</li>
-          <li><strong>ローソンストア100「100円から選べるおせち」計30品を発表（11/25）</strong>：12/25から全国のローソンストア100で販売。100円（税込108円）の商品を昨年の7品から10品に拡充（たけのこ煮、たたきごぼうなど新商品）。au PAY マーケット ダイレクトストアでセット予約を11/25から開始（15品セット 5,980円、25品セット 7,980円、30品セット 8,980円）。</li>
+          <li><strong>からあげクン 黄金チキン味・黄金チキンレッド味（12/1発売、各298円）</strong>：3年連続の黄金チキン味に、赤唐辛子の辛さを加えたレッド味が今年初登場。10種のスパイスとハーブが特徴。12/1〜7はからあげクン全品が1個増量（5個→6個）。12/8〜14は対象商品購入でドリンク無料引換券がもらえる第2弾も。出典：LASISA 2026-11-30。</li>
+          <li><strong>調理ロボット『I-Robo 2』のラーメン5品を発表（12/2、12/3から3店舗で順次発売）</strong>：TechMagicの調理ロボットで店内調理するラーメン。12/3に醤油系2品（鍋さばき！醤油ラーメン 399円、チャーシュー醤油ラーメン 599円）、12/10に味噌系2品、12/17にちゃんぽん風白湯野菜ラーメン（計5品、399〜699円）。対象は江東潮見一丁目店、横浜樽町三丁目店、海老名中央店の3店舗。出典：日本経済新聞 2026-12-02。</li>
+          <li><strong>一番くじ ゼルダの伝説 ハイラルコレクション（12/5発売、1回790円）</strong>：ローソンなどで順次発売。マスターソードなどが当たる。12月の一番くじはMrs. GREEN APPLE（12/19）、ハリー・ポッター（12/26）なども控える。出典：マイナビニュース 2026-12-07。</li>
+          <li><strong>『禁断の背徳フェア』12/8から開催と発表（ローソン公式サイト）</strong>：背脂たっぷりの油そばやガーリックバターのポテトチップスなど、背徳感のある菓子・ドリンク8品が12/8から登場。引用ポストでQUOカードPay 1万円分が当たるキャンペーンも12/8〜14。</li>
         </ul></div>
         <div class="col"><h4>今週の新商品 — 抜粋（税込）</h4><ul class="price-list">
-          <li><span>Uchi Café×ゴディバ ショコラロールケーキ（12/1〜）</span><span class="price">430円</span></li>
-          <li><span>Uchi Café×ゴディバ どらもっち ダブルショコラ（12/1〜）</span><span class="price">400円</span></li>
-          <li><span>ゴディバ監修 プレミアムビーフカレー（12/15〜、まちかど厨房限定）</span><span class="price">994円</span></li>
-          <li><span>ゴディバ監修 チョコバナナまん（12/29〜）</span><span class="price">298円</span></li>
-          <li><span>Uchi Café×GODIVA 至福のショコラノエル5号（クリスマスケーキ）</span><span class="price">12,000円</span></li>
-          <li><span>Uchi Café×GODIVA ショコラノエル4号（クリスマスケーキ）</span><span class="price">5,000円</span></li>
-          <li><span>ゴディバ監修 ショコラ・ラテ 200g（12/22〜）</span><span class="price">375円</span></li>
-          <li><span>ブルボン ゴディバ監修 じゃがチョコプレミアム 48g（12/22〜）</span><span class="price">498円</span></li>
+          <li><span>明太唐揚のり弁当（12/1〜）</span><span class="price">545円</span></li>
+          <li><span>旨塩だれの炙り豚カルビ弁当（麦入りご飯）（12/1〜）</span><span class="price">545円</span></li>
+          <li><span>1食分の野菜が摂れる サラダスープ チキンコンソメ（パスタ入り）（12/1〜）</span><span class="price">497円</span></li>
+          <li><span>濃厚グラタンコロッケバーガー（12/1〜）</span><span class="price">427円</span></li>
+          <li><span>からあげクン 黄金チキン味（12/1〜）</span><span class="price">298円</span></li>
+          <li><span>からあげクン 黄金チキンレッド味（12/1〜）</span><span class="price">298円</span></li>
         </ul>
-        <p class="note">ゴディバ商品はローソンストア100を除く全国のローソン店舗。発売日は順次。</p>
+        <p class="note">先週発表のゴディバコラボ20品と人気店監修グルメフェア11品は、12/1から販売開始。</p>
         </div>
       </div>
     </article>
   </section>
+  <!-- SEVEN -->
   <section id="seven">
     <article class="chain">
       <div class="chain-head s">
-        <div><h3><small>SEVEN-ELEVEN</small>セブン‐イレブン</h3><p>ブラックフライデーの揚げ物半額が実施され、ちいかわコラボの発表も。弁当・麺・スイーツの新商品も厚い週です。</p></div>
-        <span class="pill">揚げ物半額 ／ ちいかわ発表</span>
+        <div><h3><small>SEVEN-ELEVEN</small>セブン‐イレブン</h3><p>ちいかわフェアが12/3から本格開始。チキン2個で50円引きのセールも12/4から。冬らしい新商品も並びました。</p></div>
+        <span class="pill">ちいかわフェア開始 ／ チキンセール</span>
       </div>
       <div class="chain-grid">
         <div class="col"><h4>フェア・キャンペーン</h4><ul>
-          <li><strong>ブラックフライデー「揚げ物日替わり半額セール」（11/26〜29、公式発表）</strong>：人気の揚げ物4品が日替わりで半額（数量限定、全国）。11/26 若鶏のからあげ（もも）3個入り 255.96円→127.44円、11/27 五目春巻 120.96円→60.48円、11/28 アメリカンドッグ 150.12円→74.52円、11/29 ななチキ 250.56円→125.28円。初日11/26は若鶏のからあげが約630万パック突破（報道）。</li>
-          <li><strong>『ちいかわ』コラボフェア開催を発表（11/24、公式ニュースリリース）</strong>：作中の食べ物やエピソードをイメージした商品全12アイテム。商品は11/30から順次発売、フェアは12/3から。対象商品購入で限定グッズがもらえる同時購入キャンペーン（12/3〜）、LINEミニアプリのシリアル応募（12/3〜18）、スタンプラリー（12/26〜2027/1/4）も実施。</li>
+          <li><strong>『ちいかわ』コラボフェアが12/3から本格開始（発表11/24）</strong>：作中の食べ物やエピソードをイメージした商品全12アイテム。オムライス（537.84円）や背徳ラーメン（496.80円）などは12/1〜2から順次発売、中華まん4種（ごまあんまん 160.92円など）は12/3から。対象商品の同時購入でシャカプニチャームなどの限定グッズ（12/3〜）、LINEミニアプリのシリアル応募（12/3〜18）、スタンプラリー（12/26〜2027/1/4）も実施。出典：GAME Watch 2026-12-03、オリコンニュース 2026-12-03。</li>
+          <li><strong>チキンセール：対象チキン2個で50円引き（12/4〜10、7日間限定）</strong>：ななチキ、揚げ鶏、ザクチキ（魅惑のうま辛）（各250.56円）、スペシャルななチキ（骨付き）398.52円、炭火焼きローストチキンレッグ 650.16円の5品が対象。組み合わせ自由、4個で100円引き。出典：Lmaga 2026-12-03、LASISA 2026-12-03。</li>
         </ul></div>
         <div class="col"><h4>今週の新商品 — 抜粋（税込）</h4><ul class="price-list">
-          <li><span>さつまいも御飯幕の内（11/24〜）</span><span class="price">645円</span></li>
-          <li><span>札幌すみれ監修 濃厚しおラーメン（11/25〜）</span><span class="price">626円</span></li>
-          <li><span>まろやかごま豆乳の豚しゃぶうどん（11/25〜）</span><span class="price">594円</span></li>
-          <li><span>アメリカンクラブハウスサンド（11/25〜）</span><span class="price">529円</span></li>
-          <li><span>ほうれん草とベーコンのバター醤油パスタ（11/25〜）</span><span class="price">537円</span></li>
-          <li><span>ふわふわクリームのメロンパンシュー（11/24〜）</span><span class="price">280円</span></li>
-          <li><span>紅はるか使用 芋あんが主役のお団子（11/24〜）</span><span class="price">378円</span></li>
-          <li><span>7プレミアム ミルクレープ チョコ（11/26〜）</span><span class="price">408円</span></li>
-          <li><span>ゴディバ監修 チョコバナナ／ゴディバ監修 ショコラクレープ再販（11/24〜）</span></li>
+          <li><span>かつおだし香る醤油だれで食べる鶏めし（12/1〜）</span><span class="price">594円</span></li>
+          <li><span>ちいかわ 草むしり検定合格おめでとう！背徳ラーメン（12/2〜）</span><span class="price">496円</span></li>
+          <li><span>牛肉の旨み ビーフシチュードリア（12/2〜）</span><span class="price">645円</span></li>
+          <li><span>バゲットサンド ローストビーフ（12/2〜）</span><span class="price">496円</span></li>
+          <li><span>もっちもち生パスタ つぶつぶたらこクリーム（12/2〜）</span><span class="price">645円</span></li>
+          <li><span>ミニかまくら（12/2〜）</span><span class="price">518円</span></li>
+          <li><span>もちっと白いどら焼抹茶（12/2〜）</span><span class="price">226円</span></li>
+          <li><span>7プレミアム ミルクレープ チョコ（12/3〜）</span><span class="price">408円</span></li>
         </ul>
-        <p class="note">地域限定・店舗により取り扱いが異なる場合あり。</p>
+        <p class="note">地域限定・店舗により取り扱いが異なる場合あり。ちいかわ関連は上記フェア欄も参照。</p>
         </div>
       </div>
     </article>
   </section>
+  <!-- FAMIMA -->
   <section id="famima">
     <article class="chain">
       <div class="chain-head f">
-        <div><h3><small>FAMILY MART</small>ファミリーマート</h3><p>ドラクエ『スライムまん』のコラボが開始。温かい麺で綾鷹が無料になる45周年企画も。</p></div>
-        <span class="pill">ドラクエコラボ 11/24開始</span>
+        <div><h3><small>FAMILY MART</small>ファミリーマート</h3><p>チョコ尽くしの15種とBE:FIRST第2弾が12/1に同時スタート。スタッフ発案のエリア別パンも発表されました。</p></div>
+        <span class="pill">チョコだらけ15種 ／ BE:FIRST第2弾</span>
       </div>
       <div class="chain-grid">
         <div class="col"><h4>キャンペーン・おトク</h4><ul>
-          <li><strong>『ドラゴンクエストモンスターズ4 枯れ木の国のビアンカ・フローラ』コラボキャンペーン開始（11/24〜、報道：オリコン 2026/11/24）</strong>：コラボ中華まん「スライムまん（てりやき味）」258円（数量限定）。ごくまれに「メタルスライムまん」が店頭スチーマーに出現。対象アイス2個同時購入でオリジナルアクリルキーホルダー（全4種）（11/24〜12/7）。ファミペイスタンプでゲーム内コラボモンスター「ファミリナイト」がもらえる企画も。「ドラゴンクエストモンスターズ4 チップス うすしお味」275円（11/24〜）。ファミマ限定「ドラゴンクエストふくびき所スペシャル」は11/28〜（790円）。</li>
-          <li><strong>45周年大感謝祭：温かい麺を買うと「綾鷹」無料引換券（11/24〜12/7、公式プレスリリース 2026/11/24）</strong>：温かいそば・うどん・ラーメン全品が対象。引換期間は11/24〜12/14。「綾鷹」「綾鷹 濃い緑茶」650mlのいずれか1本。</li>
-          <li><strong>「1個買うと1個もらえる」キャンペーン（11/24〜30、報道：エキサイトニュース 2026/11/24）</strong>：アサヒ「ウィルキンソン タンサン」、明治「プロビオヨーグルトR-1 The GREEK」などが対象。ファミペイ提示ではロッテ「のど飴」、ノーベル「ペタグーグミ」も対象。引換期間は12/1〜7。</li>
+          <li><strong>『ファミマがチョコだらけ！』過去最大の全15種類（12/1〜、公式プレスリリース 2026-11-30）</strong>：3年目のチョコ企画が過去最大規模に。デザート、パン、菓子、ドリンク、焼き菓子から15種。ザクほろシュー（ダブルチョコクリーム）285円、もちもちショコラクレープ 278円、生チョコ入りふんわりサンド 248円、チョコフレンチトースト 198円、エクアドル産カカオ使用 チョコレートドリンク 248円など。冷やして食べるしっとり食感のチョコバウム 218円は12/8発売。</li>
+          <li><strong>BE:FIRSTコラボ 第2弾が12/1発売（発表11/19）</strong>：2年連続クリスマスアンバサダーのBE:FIRST監修商品全6種のうち、LEO監修「粗挽きソーセージのアラビアータ」578円とSOTA監修「バジルチキン」348円が12/1に登場。11/24発売の3品に続き、SHUNTO監修「コク旨味噌油そば」646円は12/8発売。ファミペイ提示でスタンプがたまり、サイン入りポスターなどが当たるキャンペーンは12/25まで。出典：ファミリーマート ニュースリリース 2026-11-19、汐塾 2026-12-01。</li>
+          <li><strong>ファミから（麻辣味）12/1発売、1個118円（数量限定）</strong>：花椒のしびれる辛さと唐辛子の辛さを合わせた新味。定番の醤油・塩と組み合わせて楽しめる。出典：LIMO 2026-12-02（ファミリーマート公式サイト商品ページ）。</li>
+          <li><strong>ストアスタッフ発案『ホイップクリームパン』9種を発表、12/8からエリア別に発売</strong>：全国のストアスタッフから寄せられた3,378件のアイデアから、9エリアごとに1品ずつ商品化。価格は150〜250円（税込）。2027年に最も好評な1品を全国発売予定。出典：オリコンニュース（プレスリリース）2026-12-05。</li>
         </ul></div>
         <div class="col"><h4>今週の新商品 — 抜粋（税込）</h4><ul class="price-list">
-          <li><span>1/3日分野菜のちゃんぽん（11/24、沖縄除く）</span><span class="price">598円</span></li>
-          <li><span>大盛 辛みそまぜそば（11/24）</span><span class="price">498円</span></li>
-          <li><span>スライムまん（てりやき味）（11/24、数量限定）</span><span class="price">258円</span></li>
-          <li><span>メタルスライムまん（ごくまれに出現、味は同一）</span><span class="price">258円</span></li>
-          <li><span>ドラゴンクエストモンスターズ4 チップス うすしお味（11/24〜）</span><span class="price">275円</span></li>
-          <li><span>ドラゴンクエストふくびき所スペシャル（11/28〜）</span><span class="price">790円</span></li>
+          <li><span>ザクほろシュー（ダブルチョコクリーム）（12/1〜）</span><span class="price">285円</span></li>
+          <li><span>もちもちショコラクレープ（12/1〜）</span><span class="price">278円</span></li>
+          <li><span>生チョコ入りふんわりサンド（12/1〜）</span><span class="price">248円</span></li>
+          <li><span>ごろっとチョコチャンククッキー（12/1〜）</span><span class="price">230円</span></li>
+          <li><span>ごろっとチョコのブラウニー（12/1〜）</span><span class="price">240円</span></li>
+          <li><span>しゃりっとチョコドーナツ（12/1〜）</span><span class="price">160円</span></li>
+          <li><span>チョコフレンチトースト（12/1〜）</span><span class="price">198円</span></li>
+          <li><span>チョコクリームチュロッキー（12/1〜）</span><span class="price">198円</span></li>
+          <li><span>エクアドル産カカオ使用 チョコレートドリンク（12/1〜）</span><span class="price">248円</span></li>
+          <li><span>ドライフルーツチョコ 清見オレンジ（12/1〜）</span><span class="price">429円</span></li>
+          <li><span>ファミから（麻辣味）（12/1〜、数量限定）</span><span class="price">118円</span></li>
+          <li><span>もちっと生地のチーズさつまいももち（発表12/7、発売12/8）</span><span class="price">343円</span></li>
         </ul>
         <p class="note">クリスマス商品全66種は予約受付中（受取 12/20〜25）。</p>
         </div>
       </div>
     </article>
   </section>
+  <!-- VERDICT -->
   <section id="verdict">
     <div class="sec-head"><h2>目的別・選び方</h2><p>今週の掲載内容だけから見た使い分け</p></div>
     <div class="verdict">
-      <div class="v-card"><h4>🍗 揚げ物で得するなら</h4><p>セブンは<strong>11/26〜29に揚げ物4品を日替わり半額</strong>で実施。ファミマは<strong>温かい麺で綾鷹無料券</strong>。</p></div>
-      <div class="v-card"><h4>🍰 スイーツを楽しむなら</h4><p>セブンは<strong>メロンパンシュー・芋あん団子・ミルクレープ チョコ</strong>。ローソンは<strong>ゴディバ20品が12/1から順次</strong>。ファミマは<strong>スライムまん</strong>。</p></div>
-      <div class="v-card"><h4>🎁 推し・コラボ狙いなら</h4><p>セブンは <strong>ちいかわ（12/3〜本格開始）</strong>、ファミマは <strong>ドラクエモンスターズ4</strong>、ローソンは <strong>ゴディバ</strong>。</p></div>
+      <div class="v-card"><h4>🍗 揚げ物で得するなら</h4><p>ローソンは<strong>からあげクン1個増量（12/1〜7）</strong>、セブンは<strong>チキン2個で50円引き（12/4〜10）</strong>。</p></div>
+      <div class="v-card"><h4>🍰 スイーツを楽しむなら</h4><p>ファミマは<strong>チョコだらけ15種</strong>、セブンは<strong>ミニかまくら・もちっと白いどら焼抹茶</strong>、ローソンは<strong>ゴディバ20品が12/1から販売開始</strong>。</p></div>
+      <div class="v-card"><h4>🎁 推し・コラボ狙いなら</h4><p>セブンは <strong>ちいかわ（12/3〜本格開始）</strong>、ファミマは <strong>BE:FIRST第2弾</strong>、ローソンは <strong>ゼルダの一番くじ（12/5〜）</strong>。</p></div>
     </div>
     <div style="height:8px"></div>
     <div class="verdict">
-      <div class="v-card"><h4>🍜 麺を食べるなら</h4><p>ファミマは<strong>ちゃんぽん・まぜそば新発売</strong>、セブンは<strong>すみれ監修しおラーメン</strong>、ローソンは<strong>人気店監修グルメフェア</strong>。</p></div>
-      <div class="v-card"><h4>📅 予約を済ませるなら</h4><p>ローソンのおせち早期店頭予約は <strong>12/10 18:00まで</strong>。ファミマのクリスマス受取は <strong>12/20〜25</strong>。ローソンストア100のおせちセット予約は <strong>11/25から</strong>。</p></div>
-      <div class="v-card"><h4>🏪 ちょっと気になる動き</h4><p>ローソン×ゴディバが<strong>カレー・中華まん・菓子まで拡大（スイーツ以外へ初進出）</strong>。セブンのちいかわは<strong>商品発売11/30からフェア12/3へと段階的にスタート</strong>。</p></div>
+      <div class="v-card"><h4>🍜 麺を食べるなら</h4><p>ローソンは<strong>調理ロボのラーメン5品（3店舗で順次）</strong>、セブンは<strong>ちいかわ背徳ラーメン</strong>、ファミマは<strong>BE:FIRST油そばは12/8発売</strong>。</p></div>
+      <div class="v-card"><h4>📅 予約を済ませるなら</h4><p>ローソンのおせち早期店頭予約は <strong>12/10 18:00まで</strong>。ファミマのクリスマス受取は <strong>12/20〜25</strong>。セブンのちいかわエニマイくじは <strong>12/12〜</strong>。</p></div>
+      <div class="v-card"><h4>🏪 ちょっと気になる動き</h4><p>ローソンの調理ロボが<strong>ラーメンに拡大（3店舗で順次）</strong>。ファミマはスタッフ発案パン9種が<strong>エリア別に登場</strong>。</p></div>
     </div>
   </section>
   <footer>
-    <p><strong>出典・確認方法</strong>：2026年12月1日にローソン、セブン‐イレブン、ファミリーマート各社の公式サイト（トップ／キャンペーン／新商品一覧／ニュースリリース）と報道を確認して作成。対象週は2026年11月24日〜11月30日（発表日・発売日ベース）。価格は各社掲載の税込表記をそのまま記載しています（セブン‐イレブンは税抜＋税込併記形式のため、税込側を記載）。地域限定・期間限定の表記は掲載どおりに残しています。</p>
+    <p><strong>出典・確認方法</strong>：2026年12月8日にローソン、セブン‐イレブン、ファミリーマート各社の公式サイト（トップ／キャンペーン／新商品一覧／ニュースリリース）と報道を確認して作成。対象週は2026年12月1日〜12月7日（発表日・発売日ベース）。価格は各社掲載の税込表記をそのまま記載しています（セブン‐イレブンは税抜＋税込併記形式のため、税込側を記載）。地域限定・期間限定の表記は掲載どおりに残しています。</p>
     <p>掲載内容は確認時点のものです。在庫・配布・クーポンは店舗や数量に限りがある場合があります。最新の条件は各社の公式サイトと店頭表示でご確認ください。</p>
-    <div class="sources"><span>出典：ローソン公式サイト</span><span>出典：セブン‐イレブン公式サイト</span><span>出典：ファミリーマート公式サイト</span><span>確認日：2026-12-01</span></div>
+    <div class="sources"><span>出典：ローソン公式サイト</span><span>出典：セブン‐イレブン公式サイト</span><span>出典：ファミリーマート公式サイト</span><span>確認日：2026-12-08</span></div>
   </footer>
 </main>
 <script>
@@ -319,6 +337,7 @@ footer p{font-size:12.5px;color:var(--muted);line-height:1.8;margin:6px 0}
       document.getElementById('compare').scrollIntoView({behavior:'smooth',block:'start'});
     });
   });
+  // nav active on scroll
   var links=document.querySelectorAll('.nav a');
   var secs=['compare','lawson','seven','famima','verdict'];
   function onScroll(){
